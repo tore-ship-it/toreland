@@ -11,7 +11,7 @@
             <ul>
                 <li><a href="https://www.instagram.com/tore_land/">Instagram: @tore_land</a></li>
                 <li><a href="https://www.tiktok.com/@toreland5">TikTok: @toreland5</a></li>
-                <li>Telefon nummer: +47 405 14 006</li>
+                <li>Telefon nummer: +47 22225555</li>
             </ul>
         </section>
         <section class="footer-roles">
