@@ -1,0 +1,236 @@
+* {
+    box-sizing: border-box;
+}
+
+html {
+    min-width: 0;
+}
+
+body {
+    max-width: 100%;
+    overflow-x: hidden;
+}
+
+img {
+    max-width: 100%;
+}
+
+.box {
+    width: 100%;
+    max-width: 100%;
+}
+
+.box img {
+    max-height: 100%;
+}
+
+.flag img,
+.landBilde,
+.landBilde img {
+    max-width: 100%;
+}
+
+@media (min-width: 901px) {
+    .flag img {
+        width: min(800px, 62vw);
+    }
+
+    .Info {
+        width: 26%;
+        margin-left: 72%;
+    }
+}
+
+@media (max-width: 900px) {
+    body {
+        margin: 0;
+        padding: 0 16px 24px;
+    }
+
+    h1 {
+        margin: 16px 0 12px;
+        font-size: clamp(32px, 9vw, 44px);
+        text-align: center;
+        overflow-wrap: anywhere;
+    }
+
+    .box {
+        height: auto;
+        min-height: 90px;
+        max-height: none;
+        margin: 0 -16px;
+        padding: 12px 16px;
+        flex-wrap: wrap;
+        gap: 10px 16px;
+    }
+
+    .box a {
+        font-size: clamp(16px, 4.5vw, 22px);
+    }
+
+    .box img {
+        width: clamp(100px, 40vw, 220px);
+        height: 60px;
+    }
+
+    .box .toreflagg {
+        width: 70px;
+        height: 40px;
+    }
+
+    .bilde-og-info {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        margin: 0;
+        font-size: clamp(16px, 4vw, 20px);
+        text-align: center;
+    }
+
+    .flag {
+        width: 100%;
+        display: flex;
+        justify-content: center;
+    }
+
+    .flag img {
+        width: min(100%, 560px);
+        height: auto;
+        margin: 8px 0 0;
+    }
+
+    .Info,
+    .om-landet,
+    .donasjonsliste,
+    .text {
+        width: 100%;
+        margin: 20px 0 0;
+        padding: 0;
+        font-size: clamp(16px, 4vw, 20px);
+    }
+
+    .Info {
+        text-align: center;
+    }
+
+    .om-landet {
+        margin-top: 24px;
+    }
+
+    .hjem-knapp,
+    .quiz-knapp {
+        width: 100%;
+        max-width: 320px;
+        margin: 16px auto;
+        padding: 12px 16px;
+        text-align: center;
+    }
+
+    .landBilde {
+        width: min(44vw, 180px);
+        height: auto;
+        margin: 16px 0 4px;
+        margin-top: 16px;
+    }
+
+    .landTekst {
+        width: 100%;
+        font-size: clamp(18px, 5vw, 28px);
+    }
+
+    .donasjonsliste {
+        font-size: clamp(18px, 4.5vw, 24px);
+        overflow-wrap: anywhere;
+    }
+
+    .quiz-container {
+        width: 100%;
+        max-width: 850px;
+        padding: 16px;
+        font-size: clamp(18px, 5vw, 24px);
+    }
+
+    .knapp,
+    #next-btn,
+    #question-number {
+        font-size: clamp(18px, 5vw, 24px);
+    }
+
+    .quiz-info p {
+        max-width: 720px;
+        width: 100%;
+        line-height: 1.5;
+    }
+
+    .site-footer {
+        width: 100%;
+        margin: 24px 0 0;
+        padding: 20px 12px;
+        text-align: left;
+    }
+
+    .site-footer section,
+    .site-footer .footer-roles {
+        flex-basis: 100%;
+        text-align: left;
+    }
+}
+
+@media (max-width: 560px) {
+    body {
+        padding-right: 12px;
+        padding-left: 12px;
+    }
+
+    .box {
+        margin-right: -12px;
+        margin-left: -12px;
+        padding: 10px 12px;
+        justify-content: center;
+    }
+
+    .box a {
+        max-width: 45%;
+        text-align: center;
+        overflow-wrap: anywhere;
+    }
+
+    .box img:not(.toreflagg) {
+        width: 90px;
+        height: 50px;
+    }
+
+    .box .toreflagg {
+        width: 60px;
+    }
+
+    .Info,
+    .om-landet,
+    .bilde-og-info,
+    .donasjonsliste {
+        text-align: left;
+    }
+
+    .bilde-og-info {
+        align-items: flex-start;
+    }
+
+    .flag {
+        align-self: stretch;
+        justify-content: flex-start;
+    }
+
+    .landBilde {
+        width: 40vw;
+    }
+
+    .quiz-container {
+        border-width: 2px;
+        padding: 12px;
+    }
+
+    .knapp,
+    #next-btn {
+        min-height: 44px;
+    }
+}

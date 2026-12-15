@@ -62,10 +62,11 @@ body{
     text-align: center;
     margin-top: 50px;
     font-size: 20px;
-    .quiz-info p {
+}
+
+.quiz-info p {
     max-width: 720px;
     line-height: 1.5;
-    }
 }
 .quiz-knapp {
     display: inline-block;

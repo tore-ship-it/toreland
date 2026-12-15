@@ -38,3 +38,18 @@
 .site-footer a {
     color: inherit;
 }
+
+@media (max-width: 900px) {
+    .site-footer {
+        width: 100%;
+        margin: 24px 0 0;
+        padding: 20px 12px;
+        text-align: left;
+    }
+
+    .site-footer section,
+    .site-footer .footer-roles {
+        flex-basis: 100%;
+        text-align: left;
+    }
+}
