@@ -278,8 +278,10 @@ const quizQuestions = [...questions];
 
 const questionEl = document.getElementById("question");
 const questionNumberEl = document.getElementById("question-number");
+const resultMessageEl = document.getElementById("result-message");
 const answerButtonsEl = document.getElementById("answer-buttons");
 const nextBtn = document.getElementById("next-btn");
+const resultLinksEl = document.getElementById("result-links");
 
 for (let i = quizQuestions.length - 1; i > 0; i--) {
   const randomIndex = Math.floor(Math.random() * (i + 1));
@@ -290,6 +292,7 @@ quizQuestions.length = Math.min(quizQuestionCount, quizQuestions.length);
 function showQuestion() {
   answerButtonsEl.innerHTML = "";
   nextBtn.style.display = "none";
+  nextBtn.innerText = "Neste spørsmål";
   const current = quizQuestions[currentIndex];
   questionNumberEl.innerText = `Spørsmål nr. ${currentIndex + 1}`;
   questionEl.innerText = current.question;
@@ -316,6 +319,9 @@ function selectAnswer(button, isCorrect) {
     });
   }
   Array.from(answerButtonsEl.children).forEach(btn => btn.disabled = true);
+  nextBtn.innerText = currentIndex === quizQuestions.length - 1
+    ? "Se resultat"
+    : "Neste spørsmål";
   nextBtn.style.display = "block";
 }
 
@@ -326,8 +332,18 @@ nextBtn.onclick = () => {
   } else {
     questionNumberEl.style.display = "none";
     questionEl.innerText = `Gratulerer! Din score ble: ${score}/${quizQuestions.length}`;
+    if (score <= 3) {
+      resultMessageEl.innerText = "Wow, du bare gikk rett inn på flaggquizen først, uten å lese om noen av landene.";
+    } else if (score <= 7) {
+      resultMessageEl.innerText = "Ok, du burde nok lese deg opp litt mer før du tar quizen igjen.";
+    } else if (score <= 9) {
+      resultMessageEl.innerText = "Godt jobba, du har endten lest deg opp på landene, eller bare tatt quizen noen par ganger.";
+    } else {
+      resultMessageEl.innerText = "Wow, virkelig godt jobba, du er mester i info om landene på Toreland. (PS det er bare å sjekke ut donasjonslista også ;)";
+    }
     answerButtonsEl.innerHTML = "";
     nextBtn.style.display = "none";
+    resultLinksEl.style.display = "flex";
   }
 };
 
