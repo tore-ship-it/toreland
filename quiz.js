@@ -104,7 +104,7 @@ const questions = [
       { text: "Senegal", correct: false },
       { text: "Holmlia", correct: false },
       { text: "Berlin", correct: true },
-      { text: "Litchenstein", correct: false },
+      { text: "Liechtenstein", correct: false },
     ]
   },
   {
@@ -117,7 +117,7 @@ const questions = [
     ]
   },
   {
-    question: "Hvordan ser DDR stitt flagg ut?",
+    question: "Hvordan ser DDR sitt flagg ut?",
     answers: [
       { text: "Hvitt felt med en rød kant. Neida jeg tuller.", correct: true },
       { text: "Auf der Heide blüht ein kleines Blümelein. Und das heißt ...", correct: false },
@@ -144,7 +144,7 @@ const questions = [
     ]
   },
   {
-    question: "Hvilken stor hendelse sjedde i Marokko 2022?",
+    question: "Hvilken stor hendelse skjedde i Marokko i 2022?",
     answers: [
       { text: "De spiste alle kamelene til Vest-Sahara", correct: false },
       { text: "3. Verdenskonflikt", correct: false },
@@ -180,7 +180,7 @@ const questions = [
     ]
   },
    {
-    question: "Hvilken valutta bruker de i Irak?",
+    question: "Hvilken valuta bruker de i Irak?",
     answers: [
       { text: "Indokinesiske stoler", correct: true },
       { text: "Vindusviskere med ledlys", correct: false },
@@ -201,7 +201,7 @@ const questions = [
     question: "Hva er ulovelig i Jordan?",
     answers: [
       { text: "Airpods", correct: false },
-      { text: "Sveitsisk valutta", correct: false },
+      { text: "Sveitsisk valuta", correct: false },
       { text: "Penner", correct: true },
       { text: "Det bermudiske treangel", correct: false },
     ]
@@ -246,7 +246,7 @@ const questions = [
     question: "Hva er styreformen til Pakistan?",
     answers: [
       { text: "Våpen", correct: false },
-      { text: "Medier og Komunikkasjon", correct: false },
+      { text: "Medier og kommunikasjon", correct: false },
       { text: "Tiktok", correct: false },
       { text: "Det velger de selv", correct: true },
     ]
@@ -337,7 +337,7 @@ nextBtn.onclick = () => {
     } else if (score <= 7) {
       resultMessageEl.innerText = "Ok, du burde nok lese deg opp litt mer før du tar quizen igjen.";
     } else if (score <= 9) {
-      resultMessageEl.innerText = "Godt jobba, du har endten lest deg opp på landene, eller bare tatt quizen noen par ganger.";
+      resultMessageEl.innerText = "Godt jobba, du har enten lest deg opp på landene eller bare tatt quizen noen ganger.";
     } else {
       resultMessageEl.innerText = "Wow, virkelig godt jobba, du er mester i info om landene på Toreland. (PS det er bare å sjekke ut donasjonslista også ;)";
     }
